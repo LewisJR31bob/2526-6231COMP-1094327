@@ -30,6 +30,7 @@ enum Mode {
     MODE_COUNT
 };
 
+
 const char* MODE_NAMES[] = { "Standard", "Hi-Sens", "User Edit", "Inspect" };
 
 // System status
